@@ -1,0 +1,92 @@
+/* 3D glassy button style for GameControls */
+.glass-btn-3d {
+  background: rgba(255,255,255,0.10);
+  box-shadow: 0 8px 32px 0 rgba(0,0,0,0.18), 0 2px 8px 0 rgba(0,0,0,0.12), 0 1.5px 4px 0 rgba(0,0,0,0.10);
+  backdrop-filter: blur(8px);
+  border-radius: 9999px;
+  border-width: 2px;
+  border-style: solid;
+  transition: all 0.18s cubic-bezier(.4,0,.2,1);
+  position: relative;
+  overflow: hidden;
+}
+.glass-btn-3d:active {
+  transform: scale(0.97) translateY(2px);
+  box-shadow: 0 2px 8px 0 rgba(0,0,0,0.18);
+}
+.shadow-3d {
+  box-shadow: 0 6px 24px 0 rgba(0,0,0,0.22), 0 1.5px 4px 0 rgba(0,0,0,0.10);
+}
+
+/* Glassy button style for GameControls */
+.glass-btn {
+  background: rgba(255,255,255,0.08);
+  box-shadow: 0 4px 24px 0 rgba(0,0,0,0.12), 0 1.5px 4px 0 rgba(0,0,0,0.10);
+  backdrop-filter: blur(6px);
+  border-radius: 9999px;
+  border-width: 2px;
+  border-style: solid;
+  transition: all 0.18s cubic-bezier(.4,0,.2,1);
+  position: relative;
+  overflow: hidden;
+}
+.glass-btn:active {
+  transform: scale(0.97);
+}
+.glass-btn:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeIn {
+  animation: fadeIn 0.7s cubic-bezier(.4,0,.2,1);
+}
+@keyframes gradient-x {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Utility for animated gradient border */
+.animate-gradient-x {
+  background-size: 200% 200%;
+  animation: gradient-x 4s ease-in-out infinite;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Smooth animations for components */
+*:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
